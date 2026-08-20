@@ -1,18 +1,16 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import AOS from 'aos';
-import 'aos/dist/aos.css';
 import App from './App.tsx';
+import { I18nProvider } from './i18n/I18nProvider.tsx';
+import { ThemeProvider } from './theme/ThemeProvider.tsx';
 import './index.css';
-
-AOS.init({
-  once: true,
-  offset: 80,
-  duration: 600,
-});
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <ThemeProvider>
+      <I18nProvider>
+        <App />
+      </I18nProvider>
+    </ThemeProvider>
   </StrictMode>,
 );

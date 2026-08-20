@@ -36,13 +36,13 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     return res.status(400).json({ error: 'Ism va xabar majburiy' });
   }
 
-  const subjLabel =
-    {
-      umumiy: "Umumiy savol",
-      loyiha: "Loyiha taklifi",
-      veb: "Veb-sayt",
-      mobil: "Mobil ilova",
-    }[mavzu || 'umumiy'] || mavzu || "Umumiy savol";
+  const subjects: Record<string, string> = {
+    umumiy: 'Umumiy savol',
+    loyiha: 'Loyiha taklifi',
+    veb: 'Veb-sayt',
+    mobil: 'Mobil ilova',
+  };
+  const subjLabel = subjects[mavzu || 'umumiy'] || mavzu || 'Umumiy savol';
 
   const fullName = [ism, familiya].filter(Boolean).join(' ').trim();
   const tel = telefon ? `+998 ${String(telefon).replace(/\s/g, '')}` : '—';

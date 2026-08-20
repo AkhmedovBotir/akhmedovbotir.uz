@@ -1,0 +1,120 @@
+{
+  "metaTitle": "Ahmedov Botir — Frontend / Full-Stack developer",
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "headline": "I build web, mobile and backend",
+    "headlineAccent": "products!",
+    "bio": "Frontend / Full-Stack developer with 4+ years of experience. I build modern, fast and user-friendly digital products.",
+    "ctaContact": "Get in touch"
+  },
+  "skills": {
+    "label": "Technologies",
+    "tabs": {
+      "all": "All",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "devops": "DevOps"
+    }
+  },
+  "sections": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "achievements": "Achievements",
+    "contact": "Contact",
+    "at": "at"
+  },
+  "experience": {
+    "ttsa": {
+      "role": "Frontend / Full-Stack developer",
+      "period": "May 2025 — present",
+      "description": "Built a trade and logistics ecosystem from scratch, connecting agents, outlets, counterparties and suppliers. Created a marketplace with a React Native (Expo) Android app and a React.js web platform. Designed a Node.js, Express.js and MongoDB monolith, plus recruiting, analytics and HRM systems."
+    },
+    "sarget": {
+      "role": "Frontend / Full-Stack developer, mentor",
+      "period": "April 2025 — October 2025",
+      "description": "Taught Frontend, Backend and Mobile Development. Prepared 100+ students from beginner level to real projects and employment. Shipped internal LMS, CRM and mobile solutions for the academy."
+    },
+    "winstrike": {
+      "role": "Frontend / Full-Stack developer",
+      "period": "November 2024 — March 2025",
+      "description": "Helped build a startup from scratch. Delivered Mixmall (marketplace, admin panel, courier app), OrzuCRM, MilliyCRM and a Bar System. Used React, Next.js, Node.js, MongoDB and React Native with scalable architecture."
+    },
+    "dispanser": {
+      "role": "Frontend developer / IT specialist",
+      "period": "February 2023 — November 2024",
+      "description": "Supported IT infrastructure at a public medical institution, trained staff on internal systems, and built CRM-like web interfaces with JavaScript, TypeScript, React and Next.js."
+    },
+    "barkamol": {
+      "role": "Frontend Mentor / Frontend Developer",
+      "period": "September 2022 — February 2023",
+      "description": "Trained 30+ students in Frontend and Foundation tracks and helped launch the official Barkamol Avlod Andijon website, covering frontend, backend integration and testing."
+    },
+    "digitalcity": {
+      "role": "Frontend React Developer (intern)",
+      "period": "May 2022 — September 2022",
+      "description": "Selected from 100+ candidates. Built frontend modules for a sports web platform and integrated them with backend APIs using Git and team workflows."
+    }
+  },
+  "education": {
+    "isft": {
+      "school": "ISFT University",
+      "field": "Information technologies and systems",
+      "period": "2025 — present"
+    },
+    "akhm": {
+      "school": "Andijan Vocational School No. 2",
+      "field": "Hardware and software specialist",
+      "period": "2020 — 2022"
+    }
+  },
+  "achievements": {
+    "nodejs": "Node.js Praktikum",
+    "frontend": "Frontend Developer (React)",
+    "swe": "Software Engineer"
+  },
+  "projects": {
+    "kpi": { "title": "KPI system", "description": "Internal KPI system for employees." },
+    "sotuv": { "title": "Sales system", "description": "Product sales system for dealers across schools." },
+    "ishber": { "title": "ishber.uz", "description": "Hiring and recruiting platform." },
+    "ttsa": { "title": "TTSA Marketplace", "description": "Trade and logistics ecosystem: agents, outlets and counterparties." },
+    "mixmall": { "title": "Mixmall", "description": "Marketplace, admin panel and courier mobile app." },
+    "orzucrm": { "title": "OrzuCRM", "description": "CRM for clients, agents, wholesale and retail orders." },
+    "lms": { "title": "LMS system", "description": "Learning management system for a training center." },
+    "bar": { "title": "Bar system", "description": "Bar system for a gaming club." },
+    "smsbot": { "title": "SMS Bomber bot", "description": "A Telegram bot built out of curiosity." }
+  },
+  "form": {
+    "intro": "Have a question or an offer? I am open to collaboration — send a message.",
+    "name": "First name",
+    "surname": "Last name",
+    "telegram": "Telegram",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Send",
+    "sending": "Sending...",
+    "required": "Name and message are required",
+    "fail": "Message was not sent",
+    "success": "Message sent.",
+    "error": "Something went wrong",
+    "subjects": {
+      "umumiy": "General question",
+      "loyiha": "Project offer",
+      "veb": "Website",
+      "mobil": "Mobile app"
+    }
+  },
+  "aria": {
+    "menu": "Open menu",
+    "close": "Close",
+    "top": "Back to top",
+    "theme": "Toggle theme",
+    "lang": "Language"
+  }
+}

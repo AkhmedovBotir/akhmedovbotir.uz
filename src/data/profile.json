@@ -1,0 +1,70 @@
+{
+  "profile": {
+    "firstName": "Botir",
+    "lastName": "Ahmedov",
+    "fullName": "Ahmedov Botir",
+    "email": "botircoders@gmail.com",
+    "phone": "+998 93 228 18 84",
+    "phoneHref": "tel:+998932281884",
+    "avatar": "/avatar.png",
+    "github": "https://github.com/AkhmedovBotir"
+  },
+  "nav": [
+    { "id": "home", "href": "#bosh" },
+    { "id": "projects", "href": "#loyihalar" },
+    { "id": "experience", "href": "#tajriba" },
+    { "id": "contact", "href": "#boglanish" }
+  ],
+  "skillTabs": ["all", "frontend", "backend", "mobile", "devops"],
+  "skillsByCategory": {
+    "all": [
+      "HTML", "CSS", "SASS", "JavaScript", "TypeScript", "React.js", "Next.js", "Vite",
+      "Tailwind CSS", "Bootstrap", "Framer Motion", "Zustand",
+      "Node.js", "Express.js", "MongoDB", "Socket.io",
+      "React Native", "Expo", "React Navigation",
+      "Git", "GitHub", "Docker", "Nginx", "PM2", "VPS", "Linux", "Figma"
+    ],
+    "frontend": [
+      "HTML", "CSS", "SASS", "JavaScript", "TypeScript", "React.js", "Next.js", "Vite",
+      "Tailwind CSS", "Bootstrap", "Framer Motion", "Zustand"
+    ],
+    "backend": ["Node.js", "Express.js", "MongoDB", "Socket.io"],
+    "mobile": ["React Native", "Expo", "React Navigation"],
+    "devops": ["Git", "GitHub", "Docker", "Nginx", "PM2", "VPS", "Linux", "Figma"]
+  },
+  "experience": [
+    { "id": "ttsa", "company": "Talab va Taklif Savdo Agency (TTSA)", "location": "Andijon", "yearStart": 2025, "yearEnd": null },
+    { "id": "sarget", "company": "Sarget IT Academy", "location": "Andijon", "yearStart": 2025, "yearEnd": 2025 },
+    { "id": "winstrike", "company": "Winstrike Group", "location": "Toshkent", "yearStart": 2024, "yearEnd": 2025 },
+    { "id": "dispanser", "company": "Andijon viloyat teri-tanosil kasalliklari dispanseri", "location": "Andijon", "yearStart": 2023, "yearEnd": 2024 },
+    { "id": "barkamol", "company": "Barkamol Avlod Andijon", "location": "Andijon", "yearStart": 2022, "yearEnd": 2023 },
+    { "id": "digitalcity", "company": "Digital City Andijon", "location": "Andijon", "yearStart": 2022, "yearEnd": 2022 }
+  ],
+  "education": [
+    { "id": "isft", "mark": "IS" },
+    { "id": "akhm", "mark": "AK" }
+  ],
+  "achievements": [
+    { "id": "nodejs", "org": "Mohirdev", "link": "https://assets.mohirdev.uz/users/63695f9e3994610062dd8100/certificates/cert-576f58f0-24a3-4a1f-be43-f02d6b3ae8c1-prac-07b6f2be.pdf" },
+    { "id": "frontend", "org": "HackerRank", "link": "https://www.hackerrank.com/certificates/iframe/7a160c29d448" },
+    { "id": "swe", "org": "HackerRank", "link": "https://www.hackerrank.com/certificates/iframe/5fd9d364d758" }
+  ],
+  "projects": [
+    { "id": "kpi", "github": "https://github.com/AkhmedovBotir/KPI-tizim" },
+    { "id": "sotuv", "github": "https://github.com/AkhmedovBotir/Sotuv-tizim" },
+    { "id": "ishber", "github": "https://github.com/AkhmedovBotir/Recruiting-Company" },
+    { "id": "ttsa", "github": "https://github.com/AkhmedovBotir/Talab-va-taklif-Agency-Marketplace-System" },
+    { "id": "mixmall", "github": "https://github.com/AkhmedovBotir/MixMall" },
+    { "id": "orzucrm", "github": "https://github.com/AkhmedovBotir/ORZU-CRM" },
+    { "id": "lms", "github": "https://github.com/AkhmedovBotir/LMS-project" },
+    { "id": "bar", "github": "https://github.com/AkhmedovBotir/Bar-System" },
+    { "id": "smsbot", "github": "https://github.com/AkhmedovBotir/SMS-Bomber-bot" }
+  ],
+  "socialLinks": [
+    { "label": "GitHub", "href": "https://github.com/AkhmedovBotir" },
+    { "label": "Telegram", "href": "https://t.me/akhmedovbotirofficial" },
+    { "label": "Instagram", "href": "https://www.instagram.com/akhmedovbotirofficial/" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/ahmedov-botir-uz/" }
+  ],
+  "contactSubjects": ["umumiy", "loyiha", "veb", "mobil"]
+}

@@ -1,0 +1,120 @@
+{
+  "metaTitle": "Ahmedov Botir — Frontend / Full-Stack dasturchi",
+  "nav": {
+    "home": "Bosh",
+    "projects": "Loyihalar",
+    "experience": "Tajriba",
+    "contact": "Bog'lanish"
+  },
+  "hero": {
+    "headline": "Veb, mobil va backend",
+    "headlineAccent": "mahsulotlar yarataman!",
+    "bio": "4+ yillik tajribaga ega Frontend / Full-Stack dasturchi. Zamonaviy, tezkor va foydalanuvchiga qulay raqamli mahsulotlar yarataman.",
+    "ctaContact": "Bog'lanish"
+  },
+  "skills": {
+    "label": "Texnologiyalar",
+    "tabs": {
+      "all": "Barchasi",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "devops": "DevOps"
+    }
+  },
+  "sections": {
+    "projects": "Loyihalar",
+    "experience": "Tajriba",
+    "education": "Ta'lim",
+    "achievements": "Yutuqlar",
+    "contact": "Aloqa",
+    "at": "—"
+  },
+  "experience": {
+    "ttsa": {
+      "role": "Frontend / Full-Stack dasturchi",
+      "period": "May 2025 — hozirgacha",
+      "description": "Noldan savdo-logistika ekotizimini ishlab chiqdim: unda agentlar, savdo nuqtalari, kontragentlar va yetkazib beruvchilar yagona tizimga birlashtirilib, savdo va biznes jarayonlari to‘liq avtomatlashtirildi. Marketplace loyihasini yaratdim — Android ilovasi React Native (Expo) asosida, veb-platformasi esa React.js, Tailwind CSS va Framer Motion yordamida ishlab chiqildi. Backend uchun Node.js, Express.js va MongoDB asosida monolit arxitektura joriy qildim."
+    },
+    "sarget": {
+      "role": "Frontend / Full-Stack dasturchi, mentor",
+      "period": "Aprel 2025 — Oktyabr 2025",
+      "description": "Frontend, Backend, Mobile Development va boshqa IT yo‘nalishlari bo‘yicha talabalarni o‘qitdim. 100 dan ortiq talabani boshlang‘ich darajadan ilk real loyihalarigacha va ishga joylashishgacha tayyorladim. Akademiya uchun LMS, CRM va mobil ilova kabi ichki IT yechimlarni joriy qildim."
+    },
+    "winstrike": {
+      "role": "Frontend / Full-Stack dasturchi",
+      "period": "Noyabr 2024 — Mart 2025",
+      "description": "Startapni noldan ishlab chiqishda ishtirok etdim. Mixmall tizimini (marketplace, admin panel va kuryerlar uchun mobil ilova), OrzuCRM, MilliyCRM va Bar System tizimlarini yaratdim. React, Next.js, Node.js, MongoDB va React Native asosida kengaytiriladigan arxitekturaga amal qildim."
+    },
+    "dispanser": {
+      "role": "Frontend dasturchi / IT mutaxassisi",
+      "period": "Fevral 2023 — Noyabr 2024",
+      "description": "Davlat tibbiyot muassasasida IT infratuzilmani qo‘llab-quvvatladim, xodimlarni tizimlar bilan ishlashga o‘rgatdim. JavaScript, TypeScript, React, Next.js va UI kutubxonalari bilan ichki veb-interfeyslar va API integratsiyalarini amalga oshirdim."
+    },
+    "barkamol": {
+      "role": "Frontend Mentor / Frontend Developer",
+      "period": "Sentabr 2022 — Fevral 2023",
+      "description": "Frontend va Foundation yo‘nalishlari bo‘yicha 30 dan ortiq talabani tayyorladim. “Barkamol Avlod Andijon” rasmiy saytining frontend qismini yaratish, backend bilan integratsiya va testlashda mas’ul bo‘ldim."
+    },
+    "digitalcity": {
+      "role": "Frontend React Developer (stajyor)",
+      "period": "May 2022 — Sentabr 2022",
+      "description": "100 dan ortiq nomzodlar orasidan tanlab olindim. Sportga oid veb-platforma frontend modullarini yaratdim va backend API bilan integratsiyada ishtirok etdim."
+    }
+  },
+  "education": {
+    "isft": {
+      "school": "ISFT Universiteti",
+      "field": "Axborot texnologiyalari va tizimlari",
+      "period": "2025 — hozirgacha"
+    },
+    "akhm": {
+      "school": "Andijon kasb-hunar maktabi №2",
+      "field": "Apparat va dasturiy ta'minot mutaxassisi",
+      "period": "2020 — 2022"
+    }
+  },
+  "achievements": {
+    "nodejs": "Node.js Praktikum",
+    "frontend": "Frontend Developer (React)",
+    "swe": "Software Engineer"
+  },
+  "projects": {
+    "kpi": { "title": "KPI tizim", "description": "Ichki xodimlar uchun KPI tizimi." },
+    "sotuv": { "title": "Sotuv tizim", "description": "Diller va sotuvchilar uchun maktablararo mahsulot savdo tizimi." },
+    "ishber": { "title": "ishber.uz", "description": "Ish berish va rekruting platformasi." },
+    "ttsa": { "title": "TTSA Marketplace", "description": "Savdo-logistika ekotizimi: agentlar, savdo nuqtalari va kontragentlar." },
+    "mixmall": { "title": "Mixmall", "description": "Marketplace, admin-panel va kuryerlar uchun mobil ilova." },
+    "orzucrm": { "title": "OrzuCRM", "description": "Mijozlar, agentlar va buyurtmalar uchun CRM tizimi." },
+    "lms": { "title": "LMS tizim", "description": "O'quv markazi uchun LMS tizimi." },
+    "bar": { "title": "Bar tizim", "description": "O'yin klubi uchun bar tizimi." },
+    "smsbot": { "title": "SMS Bomber bot", "description": "Qiziqish uchun qilingan Telegram bot." }
+  },
+  "form": {
+    "intro": "Savol yoki taklifingiz bormi? Birga ishlashga ochiqman — xabar yuboring.",
+    "name": "Ism",
+    "surname": "Familiya",
+    "telegram": "Telegram",
+    "phone": "Telefon",
+    "message": "Xabar",
+    "submit": "Yuborish",
+    "sending": "Yuborilmoqda...",
+    "required": "Ism va xabar majburiy",
+    "fail": "Xabar yuborilmadi",
+    "success": "Xabar yuborildi.",
+    "error": "Xatolik yuz berdi",
+    "subjects": {
+      "umumiy": "Umumiy savol",
+      "loyiha": "Loyiha taklifi",
+      "veb": "Veb-sayt",
+      "mobil": "Mobil ilova"
+    }
+  },
+  "aria": {
+    "menu": "Menyuni ochish",
+    "close": "Yopish",
+    "top": "Tepaga",
+    "theme": "Mavzuni almashtirish",
+    "lang": "Til"
+  }
+}

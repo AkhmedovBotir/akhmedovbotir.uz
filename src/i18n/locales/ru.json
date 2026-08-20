@@ -1,0 +1,120 @@
+{
+  "metaTitle": "Ahmedov Botir — Frontend / Full-Stack разработчик",
+  "nav": {
+    "home": "Главная",
+    "projects": "Проекты",
+    "experience": "Опыт",
+    "contact": "Контакты"
+  },
+  "hero": {
+    "headline": "Создаю веб, мобильные и backend",
+    "headlineAccent": "продукты!",
+    "bio": "Frontend / Full-Stack разработчик с опытом 4+ лет. Создаю современные, быстрые и удобные цифровые продукты.",
+    "ctaContact": "Связаться"
+  },
+  "skills": {
+    "label": "Технологии",
+    "tabs": {
+      "all": "Все",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "mobile": "Mobile",
+      "devops": "DevOps"
+    }
+  },
+  "sections": {
+    "projects": "Проекты",
+    "experience": "Опыт",
+    "education": "Образование",
+    "achievements": "Достижения",
+    "contact": "Контакты",
+    "at": "в"
+  },
+  "experience": {
+    "ttsa": {
+      "role": "Frontend / Full-Stack разработчик",
+      "period": "Май 2025 — настоящее время",
+      "description": "С нуля разработал торговую и логистическую экосистему: агенты, точки продаж, контрагенты и поставщики в единой системе. Создал маркетплейс — Android-приложение на React Native (Expo) и веб-платформу на React.js. Спроектировал монолит на Node.js, Express.js и MongoDB, а также системы рекрутинга, аналитики и HRM."
+    },
+    "sarget": {
+      "role": "Frontend / Full-Stack разработчик, ментор",
+      "period": "Апрель 2025 — Октябрь 2025",
+      "description": "Обучал студентов Frontend, Backend и Mobile Development. Подготовил более 100 студентов от начального уровня до реальных проектов и трудоустройства. Внедрил внутренние LMS, CRM и мобильное приложение для академии."
+    },
+    "winstrike": {
+      "role": "Frontend / Full-Stack разработчик",
+      "period": "Ноябрь 2024 — Март 2025",
+      "description": "Участвовал в создании стартапа с нуля. Разработал Mixmall (маркетплейс, админ-панель и приложение для курьеров), OrzuCRM, MilliyCRM и Bar System. Использовал React, Next.js, Node.js, MongoDB и React Native."
+    },
+    "dispanser": {
+      "role": "Frontend-разработчик / IT-специалист",
+      "period": "Февраль 2023 — Ноябрь 2024",
+      "description": "Поддерживал IT-инфраструктуру государственного медучреждения, обучал сотрудников внутренним системам и разрабатывал веб-интерфейсы на JavaScript, TypeScript, React и Next.js."
+    },
+    "barkamol": {
+      "role": "Frontend Mentor / Frontend Developer",
+      "period": "Сентябрь 2022 — Февраль 2023",
+      "description": "Подготовил более 30 студентов по Frontend и Foundation. Участвовал в запуске официального сайта «Barkamol Avlod Andijon»: фронтенд, интеграция с бэкендом и тестирование."
+    },
+    "digitalcity": {
+      "role": "Frontend React Developer (стажёр)",
+      "period": "Май 2022 — Сентябрь 2022",
+      "description": "Отобран среди 100+ кандидатов. Разработал фронтенд-модули спортивной веб-платформы и участвовал в интеграции с backend API."
+    }
+  },
+  "education": {
+    "isft": {
+      "school": "Университет ISFT",
+      "field": "Информационные технологии и системы",
+      "period": "2025 — настоящее время"
+    },
+    "akhm": {
+      "school": "Андижанская профессиональная школа №2",
+      "field": "Специалист по аппаратному и программному обеспечению",
+      "period": "2020 — 2022"
+    }
+  },
+  "achievements": {
+    "nodejs": "Node.js Praktikum",
+    "frontend": "Frontend Developer (React)",
+    "swe": "Software Engineer"
+  },
+  "projects": {
+    "kpi": { "title": "KPI система", "description": "Внутренняя KPI-система для сотрудников." },
+    "sotuv": { "title": "Система продаж", "description": "Система продаж товаров для дилеров между школами." },
+    "ishber": { "title": "ishber.uz", "description": "Платформа найма и рекрутинга." },
+    "ttsa": { "title": "TTSA Marketplace", "description": "Торгово-логистическая экосистема: агенты, точки продаж и контрагенты." },
+    "mixmall": { "title": "Mixmall", "description": "Маркетплейс, админ-панель и мобильное приложение для курьеров." },
+    "orzucrm": { "title": "OrzuCRM", "description": "CRM для клиентов, агентов, оптовых и розничных заказов." },
+    "lms": { "title": "LMS система", "description": "LMS для учебного центра." },
+    "bar": { "title": "Bar система", "description": "Бар-система для игрового клуба." },
+    "smsbot": { "title": "SMS Bomber bot", "description": "Telegram-бот, сделанный из интереса." }
+  },
+  "form": {
+    "intro": "Есть вопрос или предложение? Открыт к сотрудничеству — напишите.",
+    "name": "Имя",
+    "surname": "Фамилия",
+    "telegram": "Telegram",
+    "phone": "Телефон",
+    "message": "Сообщение",
+    "submit": "Отправить",
+    "sending": "Отправка...",
+    "required": "Имя и сообщение обязательны",
+    "fail": "Сообщение не отправлено",
+    "success": "Сообщение отправлено.",
+    "error": "Произошла ошибка",
+    "subjects": {
+      "umumiy": "Общий вопрос",
+      "loyiha": "Предложение проекта",
+      "veb": "Веб-сайт",
+      "mobil": "Мобильное приложение"
+    }
+  },
+  "aria": {
+    "menu": "Открыть меню",
+    "close": "Закрыть",
+    "top": "Наверх",
+    "theme": "Сменить тему",
+    "lang": "Язык"
+  }
+}

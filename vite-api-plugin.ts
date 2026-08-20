@@ -46,10 +46,13 @@ export function viteApiPlugin(env: Record<string, string>): Plugin {
               return;
             }
 
-            const subjLabel =
-              { umumiy: "Umumiy savol", loyiha: "Loyiha taklifi", veb: "Veb-sayt", mobil: "Mobil ilova" }[mavzu || 'umumiy'] ||
-              mavzu ||
-              "Umumiy savol";
+            const subjects: Record<string, string> = {
+              umumiy: 'Umumiy savol',
+              loyiha: 'Loyiha taklifi',
+              veb: 'Veb-sayt',
+              mobil: 'Mobil ilova',
+            };
+            const subjLabel = subjects[String(mavzu || 'umumiy')] || String(mavzu || 'Umumiy savol');
 
             const fullName = [ism, familiya].filter(Boolean).join(' ').trim();
             const tel = telefon ? `+998 ${String(telefon).replace(/\s/g, '')}` : '—';
